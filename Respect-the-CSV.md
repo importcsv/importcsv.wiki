@@ -1,6 +1,3 @@
-# Respect the CSV
-
-
 The CSV format (RFC 4180) provides guidelines often ignored in practice, creating complexity beneath its simplicity. Despite challenges for developers, CSV's plain text nature ensures its widespread adoption and longevity compared to more complex formats.
 
 ## Why CSV Imports Matter for SaaS
